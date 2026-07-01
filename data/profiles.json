@@ -1,0 +1,14 @@
+{
+  "John": {
+    "relation": "son",
+    "last_topic": "weekend lunch with family"
+  },
+  "Maya": {
+    "relation": "daughter",
+    "last_topic": "doctor appointment follow-up"
+  },
+  "Priya": {
+    "relation": "caregiver",
+    "last_topic": "morning medication routine"
+  }
+}
